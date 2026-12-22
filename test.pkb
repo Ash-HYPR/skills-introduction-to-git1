@@ -1,0 +1,7 @@
+CREATE OR REPLACE PACKAGE BODY test AS
+  PROCEDURE sample IS
+  BEGIN
+    NULL;
+  END sample;
+END test;
+/
